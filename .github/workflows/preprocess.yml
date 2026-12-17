@@ -1,0 +1,28 @@
+name: Automated preprocessing and notebook validation
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preprocess:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.7'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m ipykernel install --user --name sml312
+      - name: Run automatic preprocessing
+        run: python preprocessing/automate_Muhammad_Habib_Rafi.py
+      - name: Run every notebook cell
+        run: python execute_notebook.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: executed-experiment-and-preprocessing
+          path: |
+            preprocessing/dataset_preprocessing/
+            Eksperimen_Muhammad-Habib-Rafi.ipynb
