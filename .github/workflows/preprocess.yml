@@ -25,4 +25,6 @@ jobs:
           name: executed-experiment-and-preprocessing
           path: |
             preprocessing/dataset_preprocessing/
-            Eksperimen_Muhammad-Habib-Rafi.ipynb
+            preprocessing/Eksperimen_Muhammad-Habib-Rafi.ipynb
+            preprocessing/dataset_manual/
+            preprocessing/manual_automatic_parity.json

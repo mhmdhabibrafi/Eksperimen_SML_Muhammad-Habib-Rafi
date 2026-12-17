@@ -4,6 +4,8 @@ Dataset primer: ulasan Steam Cities: Skylines II (appid 949230), dikumpulkan den
 
 Notebook mengikuti bagian template yang diberikan: Perkenalan Dataset, Import Library, Memuat Dataset, EDA, Data Preprocessing. Markdown template dipertahankan. Salinan sumber template: https://colab.research.google.com/drive/1vSTQWWgGqPGBGHvv8lbeGdoa5N92D_UC
 
+Notebook berada di `preprocessing/Eksperimen_Muhammad-Habib-Rafi.ipynb`. Lima cell preprocessing memperlihatkan normalisasi, filter target/teks pendek, deduplikasi, split stratified, dan ekspor secara manual. Setelah seluruh hasil manual selesai, cell terakhir menjalankan jalur otomatis secara independen dan membuktikan kesamaan DataFrame serta SHA256 keempat file hasil. Bukti: `preprocessing/manual_automatic_parity.json`.
+
 Python 3.12.7:
 ```sh
 pip install -r requirements.txt

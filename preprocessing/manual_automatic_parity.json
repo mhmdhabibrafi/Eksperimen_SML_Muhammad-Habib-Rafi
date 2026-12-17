@@ -1,0 +1,22 @@
+{
+  "train.csv": {
+    "manual_sha256": "a8454ed7af027a4f5cc00a68a2fe9503b501739bbe30080894ae781d42b24a69",
+    "automatic_sha256": "a8454ed7af027a4f5cc00a68a2fe9503b501739bbe30080894ae781d42b24a69",
+    "identical": true
+  },
+  "validation.csv": {
+    "manual_sha256": "4387ee045276a5b130b745fcc93678c2bbf6a022a4ffce030963faca5cf45c6f",
+    "automatic_sha256": "4387ee045276a5b130b745fcc93678c2bbf6a022a4ffce030963faca5cf45c6f",
+    "identical": true
+  },
+  "test.csv": {
+    "manual_sha256": "e5d23268d0afa1467414b97977858fed2a5a3ac727b79a4e11f37aca0ed14312",
+    "automatic_sha256": "e5d23268d0afa1467414b97977858fed2a5a3ac727b79a4e11f37aca0ed14312",
+    "identical": true
+  },
+  "validation.json": {
+    "manual_sha256": "3326835e6773627bea153cc9b9441bcaa1a0d98066b90ed3ff1d692696df1527",
+    "automatic_sha256": "3326835e6773627bea153cc9b9441bcaa1a0d98066b90ed3ff1d692696df1527",
+    "identical": true
+  }
+}
